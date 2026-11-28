@@ -39,6 +39,8 @@ these relations also apply to an ordinary competence, not only a new kernel.
 
 ## Understand what should become capable
 
+**Coherence recall within each operating node.** When forming, evolving or reviewing a competence, function or cooperating activity, preserve or form a short situated reminder in its operating method that leads back to the receiving kernel's actual sources and pertinent competence bodies. If a local solution, repeated action or handoff narrows awareness of the system, recover the relevant source knowledge, recompose the current object and intent and continue from the changed field. If the kernel itself is no longer operative, return through its native boot. Use the receiver's reachable sources; do not require access to a private producer repository. Keep existing effective reminders, rather than copying identical text into every file. The reminder is neither a separate check nor evidence of coherence or assimilation.
+
 Begin from the context built from sources and work, the intent derived there,
 available competences and what could now become useful. The intent may still
 be changing as knowledge or consequences enrich that context. Formation can

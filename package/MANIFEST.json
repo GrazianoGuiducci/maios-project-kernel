@@ -86,7 +86,7 @@
     "projection_sha256": "4d869187d89ab6a5e8db907886daa2fc73e315827d22a1a3962eee3c91d10fa0",
     "revision_claim": "content_addressed_source_tree",
     "source_manifest_sha256": "b168b1312ec6ca792588a2f6510ce7498bdd0badb873aba0ed57847ee809b01f",
-    "tree_sha256": "f2ee2be8451949b0aa1145b10a5796f8b015db88e3286f2f9cc2cb44b9f74294"
+    "tree_sha256": "0478f6b7c7b86f03d291292baf9577be092044908fa9ed1493f34f1d51bfb965"
   },
   "target_modes": [
     "new_repository",

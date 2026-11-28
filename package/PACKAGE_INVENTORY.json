@@ -24,7 +24,7 @@
     {
       "bytes": 3487,
       "path": "MANIFEST.json",
-      "sha256": "b63bcb34dc5bc9e3786d3f161f679840fc5e4245485688a723461176ff87d919"
+      "sha256": "149ff4cd386a1a819ee2475ebdbbb2944599e47a2b3e71efe36a6696b36a6d51"
     },
     {
       "bytes": 1259,
@@ -267,9 +267,9 @@
       "sha256": "5c7e9e40185097fa6d3de91491f360dc3229c62f5c140ae61b62c04b0508ad29"
     },
     {
-      "bytes": 20012,
+      "bytes": 20842,
       "path": "payload/skills/maios-project-competence-formation/SKILL.md",
-      "sha256": "c4ec953895a263d0e902f87fe3232286a8006cb98c20cc1b81faf86a0912287d"
+      "sha256": "c86eccd59efc978a1e4dc81598a3082eabc9b5e93bc084f73d1e170e9fdef5b2"
     },
     {
       "bytes": 7914,
