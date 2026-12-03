@@ -105,6 +105,8 @@ from every receiving model. The [generative startup seed](skills/maios-project-c
 and [competence formation owner](skills/maios-project-competence-formation/SKILL.md)
 make the method available for inspection and use.
 
+For a first AI project in a company, see the [worked Business AI Canvas](https://maios.it/guides/how-to-introduce-ai-in-business/#scenario). It shows what a team can verify in a first trial and what to save for the next task.
+
 ## Coding hosts and evidence
 
 The package provides profiles for `codex`, `claude`, `opencode`, `hermes`,

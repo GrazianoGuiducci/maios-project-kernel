@@ -109,6 +109,8 @@ ogni modello destinatario. Il [seed generativo di avvio](skills/maios-project-co
 e la [competenza di formazione](skills/maios-project-competence-formation/SKILL.md)
 rendono il metodo disponibile per comprenderlo e usarlo.
 
+Per impostare un primo progetto AI in azienda, consulta il [Canvas compilato](https://maios.it/guide/come-introdurre-ai-in-azienda/#scenario). Mostra che cosa verificare nella prima prova e che cosa conservare per il lavoro successivo.
+
 ## Host ed evidenze
 
 Il pacchetto offre profili per `codex`, `claude`, `opencode`, `hermes`,
